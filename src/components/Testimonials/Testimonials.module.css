@@ -1,0 +1,126 @@
+.section {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(249, 115, 22, 0.05) 0%, transparent 60%),
+    var(--neutral-900);
+}
+
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--neutral-100);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  color: var(--neutral-400);
+  max-width: 440px;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--neutral-850);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--border-default);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.hunterCard {
+  border-color: rgba(249, 115, 22, 0.15);
+}
+.hunterCard:hover {
+  border-color: rgba(249, 115, 22, 0.3);
+  box-shadow: var(--shadow-lg), 0 0 20px rgba(249, 115, 22, 0.08);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.quoteIcon { color: var(--neutral-600); }
+
+.quote {
+  font-size: 0.9rem;
+  color: var(--neutral-300);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.highlight {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--success);
+  background: var(--success-bg);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 4px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footerInfo { flex: 1; min-width: 0; }
+
+.name {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--neutral-100);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.role {
+  font-size: 0.75rem;
+  color: var(--neutral-500);
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+  color: var(--brand-accent);
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,301 @@
+.section {
+  background: var(--neutral-950);
+  position: relative;
+  overflow: hidden;
+}
+
+.accent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background: radial-gradient(ellipse 60% 50% at 100% 50%, rgba(249, 115, 22, 0.07) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  gap: 80px;
+  align-items: center;
+}
+
+/* Left */
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: var(--neutral-100);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  color: var(--neutral-400);
+  line-height: 1.7;
+  max-width: 460px;
+}
+
+.perks {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.perk {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.perkIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.22);
+  color: var(--brand-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perkTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--neutral-100);
+  margin-bottom: 4px;
+}
+
+.perkDesc {
+  font-size: 0.8375rem;
+  color: var(--neutral-400);
+  line-height: 1.55;
+}
+
+.ctaRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ctaNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--neutral-500);
+}
+
+.ctaNote svg { color: var(--success); }
+
+/* Right */
+.right {
+  position: relative;
+}
+
+.leaderboard {
+  background: var(--neutral-850);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.lbHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--neutral-200);
+}
+
+.lbHeaderIcon { color: var(--brand-accent); }
+
+.lbViewAll {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--brand-primary);
+}
+.lbViewAll:hover { text-decoration: underline; }
+
+.lbList {
+  padding: 8px 0;
+}
+
+.lbRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  transition: background var(--transition-fast);
+  cursor: pointer;
+}
+
+.lbRow:hover { background: rgba(255, 255, 255, 0.04); }
+
+.lbRank { width: 28px; text-align: center; flex-shrink: 0; }
+
+.rankGold {
+  font-size: 0.875rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--brand-accent), var(--brand-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.rankNum {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--neutral-500);
+}
+
+.lbInfo { flex: 1; min-width: 0; }
+
+.lbName {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--neutral-100);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.verifiedIcon { color: var(--info); }
+.lbBadge { font-size: 0.875rem; }
+
+.lbMeta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  color: var(--neutral-500);
+}
+
+.lbRight { text-align: right; flex-shrink: 0; }
+
+.lbEarnings {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--success);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.lbRating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.7rem;
+  color: var(--neutral-400);
+  justify-content: flex-end;
+}
+.lbRating svg { color: var(--brand-accent); }
+
+/* Earnings Summary */
+.earningsSummary {
+  display: flex;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.earningsItem {
+  flex: 1;
+  padding: 16px;
+  text-align: center;
+}
+
+.earningsLabel {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--neutral-500);
+  font-weight: 500;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.earningsItem strong {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--neutral-100);
+  font-family: var(--font-display);
+}
+
+.earningsItem strong span {
+  font-size: 0.8rem;
+  color: var(--neutral-500);
+  font-weight: 500;
+}
+
+.earningsDivider {
+  width: 1px;
+  background: var(--border-subtle);
+  align-self: stretch;
+}
+
+/* Floating Card */
+.floatingCard {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  z-index: 10;
+  animation: float 4s ease-in-out infinite;
+}
+
+.floatingCardInner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--neutral-800);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-radius: var(--radius-xl);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-xl), 0 0 20px rgba(249, 115, 22, 0.15);
+  white-space: nowrap;
+}
+
+.floatingEmoji { font-size: 1.5rem; line-height: 1; }
+
+.floatingCardInner strong {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--neutral-100);
+  margin-bottom: 3px;
+}
+
+.floatingCardInner p {
+  font-size: 0.7rem;
+  color: var(--neutral-400);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr 400px;
+    gap: 48px;
+  }
+  .floatingCard { display: none; }
+}
+
+@media (max-width: 768px) {
+  .layout { grid-template-columns: 1fr; }
+  .right { order: -1; }
+}
